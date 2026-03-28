@@ -1,0 +1,9 @@
+.venv/
+**/.venv
+__pycache__/
+browser_data/
+data/
+downloads/
+*.db
+*.jsonl
+.DS_Store

@@ -1,0 +1,5 @@
+playwright
+requests
+tqdm
+ffmpeg-python
+openai-whisper
